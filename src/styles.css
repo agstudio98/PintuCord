@@ -1,3 +1,60 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Gabarito:wght@400;700&family=Arsenal:wght@400;700&display=swap');
+@import "tailwindcss";
 
-@import 'tailwindcss';
+@theme {
+  --font-logo: "Berkshire Swash", serif;
+  --font-heading: "Gabarito", sans-serif;
+  --font-body: "Arsenal", sans-serif;
+
+  /* Colors for Day Mode (Light background) */
+  --color-day-bg: #f8f9fa;
+  --color-day-text: #212529;
+  --color-day-primary: #9b59b6; /* Purple */
+  --color-day-secondary: #e91e63; /* Pink */
+
+  /* Colors for Night Mode (Dark background) */
+  --color-night-bg: #1a1a1a;
+  --color-night-text: #ffffff;
+  --color-night-primary: #8e44ad; /* Darker Purple */
+  --color-night-secondary: #c2185b; /* Darker Pink */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.logo-font {
+  font-family: var(--font-logo);
+}
+
+/* Base styles for dark/light mode classes */
+.day-mode {
+  background-color: #1a1a1a; /* User specified White text on dark background for Day Mode */
+  color: #ffffff;
+}
+
+.day-mode .text-soft-pink { color: #ff80ab; }
+.day-mode .text-soft-purple { color: #ce93d8; }
+
+.night-mode {
+  background-color: #ffffff; /* User specified Black text on light background for Night Mode */
+  color: #000000;
+}
+
+.night-mode .text-dark-pink { color: #c2185b; }
+.night-mode .text-dark-purple { color: #8e44ad; }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}

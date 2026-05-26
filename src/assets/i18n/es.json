@@ -1,0 +1,35 @@
+{
+  "NAV": {
+    "CATALOG": "Catálogo",
+    "LOGIN": "Ingresar",
+    "LOGOUT": "Salir",
+    "HOME": "Inicio"
+  },
+  "HOME": {
+    "TITLE": "PintuCord",
+    "SLOGAN": "Calidad profesional para cada proyecto.",
+    "WHO_WE_ARE": "Quiénes somos",
+    "WHO_WE_ARE_TEXT": "Somos una tienda de pinturas con más de 20 años de experiencia, socios de las mejores marcas como Fadepa, Nelson y Tersuave.",
+    "TOP_PROMOS": "Promociones Principales",
+    "EVENTS": "Próximos Eventos",
+    "PAY_METHODS": "Métodos de Pago",
+    "TIMELINE_TITLE": "Nuestro Trayecto"
+  },
+  "CATALOG": {
+    "FILTER": "Filtrar productos",
+    "MAIN_TITLE": "Catálogo de Productos",
+    "ORDER_CONFIRM": "Confirmar Pedido"
+  },
+  "SUPPORT": {
+    "TITLE": "Soporte",
+    "CLAIMS_HISTORY": "Historial de Reclamos",
+    "CHAT": "Habla con nosotros"
+  },
+  "USER": {
+    "MAINTENANCE": "Conexión no disponible, en mantenimiento",
+    "GOOGLE_LOGIN": "Iniciar sesión con Google"
+  },
+  "FOOTER": {
+    "DESIGN_BY": "Desarrollado por Ag Studio's 2026"
+  }
+}

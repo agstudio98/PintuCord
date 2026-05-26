@@ -1,0 +1,35 @@
+{
+  "NAV": {
+    "CATALOG": "Catalog",
+    "LOGIN": "Login",
+    "LOGOUT": "Logout",
+    "HOME": "Home"
+  },
+  "HOME": {
+    "TITLE": "PintuCord",
+    "SLOGAN": "Professional quality for every project.",
+    "WHO_WE_ARE": "Who we are",
+    "WHO_WE_ARE_TEXT": "We are a paint store with over 20 years of experience, partnering with the best brands like Fadepa, Nelson, and Tersuave.",
+    "TOP_PROMOS": "Top Promotions",
+    "EVENTS": "Upcoming Events",
+    "PAY_METHODS": "Payment Methods",
+    "TIMELINE_TITLE": "Our Journey"
+  },
+  "CATALOG": {
+    "FILTER": "Filter products",
+    "MAIN_TITLE": "Product Catalog",
+    "ORDER_CONFIRM": "Confirm Order"
+  },
+  "SUPPORT": {
+    "TITLE": "Support",
+    "CLAIMS_HISTORY": "Claims History",
+    "CHAT": "Chat with us"
+  },
+  "USER": {
+    "MAINTENANCE": "Connection not available, under maintenance",
+    "GOOGLE_LOGIN": "Sign in with Google"
+  },
+  "FOOTER": {
+    "DESIGN_BY": "Developed by Ag Studio's 2026"
+  }
+}
